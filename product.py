@@ -1,4 +1,5 @@
-shoes=float(input("Enter a price of shoes:"))
+import sys
+shoes=float(sys.argv[0])
 clothes=float(input("Enter a price of clothes:"))
 smartphone=float(input("Enter a price of smartphone:"))
 smartwatch=float(input("Enter a price of smartwatch:"))
