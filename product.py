@@ -1,11 +1,12 @@
-shoes=float(input("Enter a price of shoes:"))
-clothes=float(input("Enter a price of clothes:"))
-smartphone=float(input("Enter a price of smartphone:"))
-smartwatch=float(input("Enter a price of smartwatch:"))
+import sys
+shoes=float(sys.argv[0])
+clothes=float(sys.argc[1])
+smartphone=float(sys.argv[2])
+smartwatch=float(sys.argv[3])
 
 total = shoes + clothes + smartphone + smartwatch
 
-print("\n----Product Prices----\n")
+print("Product Prices\n")
 print("Shoes:",shoes)
 print("Clothes:",clothes)
 print("Smartphone:",smartphone)
