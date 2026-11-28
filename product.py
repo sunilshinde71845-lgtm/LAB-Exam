@@ -1,9 +1,9 @@
 import sys
 
-shoes = float(sys.argv[0])
-clothes = float(sys.argv[1])
-smartphone = float(sys.argv[2])
-smartwatch = float(sys.argv[3])
+shoes = int(sys.argv[0])
+clothes = int(sys.argv[1])
+smartphone = int(sys.argv[2])
+smartwatch = int(sys.argv[3])
 
 total = shoes + clothes + smartphone + smartwatch
 
