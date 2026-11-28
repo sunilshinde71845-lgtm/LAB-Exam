@@ -5,6 +5,7 @@ smartphone=float(sys.argv[2])
 smartwatch=float(sys.argv[3])
 
 total = shoes + clothes + smartphone + smartwatch
+if __name__:"__main__"
 
 print("\n----Product Prices----\n")
 print("Shoes:",shoes)
